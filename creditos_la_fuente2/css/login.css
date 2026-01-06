@@ -1,0 +1,133 @@
+/* Reset y estilos base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url(https://i.pinimg.com/736x/f2/a5/1d/f2a51d8cab2d8ca29e5071aa87532479.jpg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Contenedor del formulario */
+.container {
+  background-color: rgba(255, 253, 245, 0.95); /* Color crema suave */
+  padding: 2.5rem 3rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+}
+
+/* Estilo del formulario */
+.formulario h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #4a3f35; /* Marrón oscuro */
+  text-align: center;
+}
+
+.formulario p {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #7a6f63;
+}
+
+.formulario label {
+  display: block;
+  margin-top: 1rem;
+  margin-bottom: 0.25rem;
+  color: #5b4e45;
+  font-weight: 500;
+}
+
+.formulario input[type="email"],
+.formulario input[type="password"] {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #c8bfb5;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: #fffaf4;
+  transition: border-color 0.3s;
+}
+
+.formulario input:focus {
+  outline: none;
+  border-color: #a89078;
+}
+
+/* Opciones adicionales */
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+  color: #7a6f63;
+}
+
+.options a {
+  padding-left: 20px;
+  text-decoration: none;
+  color: #615c5c; /* Marrón suave */
+}
+
+.options a:hover {
+  text-decoration: underline;
+}
+
+/* Botón */
+.btn-primary {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #656463; /* Color crema tostado */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Registro */
+.register-link {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.register-link a {
+  color: #615c5c;
+  text-decoration: none;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+/* Error */
+.error-message {
+  background-color: #f8e7dc;
+  color: #8b3c27;
+  padding: 0.75rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  border: 1px solid #f3c5b9;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .container {
+    padding: 2rem;
+  }
+
+  .formulario h2 {
+    font-size: 1.5rem;
+  }
+}
